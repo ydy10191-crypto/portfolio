@@ -262,21 +262,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .cv .lno{stroke:rgba(28,13,5,.22);stroke-width:1;fill:none}
 .cv .seg{stroke:#d54b14;stroke-width:3;fill:none;stroke-linecap:round}
 
-/* case comparison */
-.compare{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin-top:4px}
-.cmp{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f3}
-.cmp.after{background:var(--dark);color:var(--dark-ink);border-color:var(--dark)}
-.cmp .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
-.cmp.after .k{color:var(--accent-br)}
-.cmp dl{margin:8px 0 0;display:grid;gap:6px}
-.cmp dl div{display:flex;justify-content:space-between;gap:10px;font-size:14px}
-.cmp dt{color:var(--muted)}
-.cmp.after dt{color:var(--dark-muted)}
-.cmp dd{margin:0;font-weight:700;text-align:right}
-.cmp.after dd{color:var(--dark-ink)}
-.cmp .arrow{align-self:center;font-weight:800;color:var(--accent);font-size:18px}
-@media (max-width:520px){.compare{grid-template-columns:1fr}.cmp .arrow{transform:rotate(90deg);justify-self:center}}
-
 /* details list of events */
 details.events{margin-top:2px;border:1px solid var(--line);border-radius:12px;background:#fbf8f3;overflow:hidden}
 details.events summary{cursor:pointer;list-style:none;padding:14px 18px;font-size:14.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -716,7 +701,7 @@ details.events[open] summary::after{content:"–"}
         </div>
         <!-- CASE 01 VIZ:START -->
         <figure class="case-viz" role="img" aria-label="개편 전 맞춤 개발(구축 기간 1~2개월, 비용 부담 큼)에서 공통 기능 모듈과 추가 견적으로 개편해 구축 2~3주, 약 60~70% 절감으로 바뀐 비교 도식">
-          <figcaption>한눈에 보기 — 개편 전 → 모듈화 → 개편 후</figcaption>
+          <figcaption>한눈에 보기 — 개편 전 → 모듈화 → 개편 후 · 개편 전후 제공 범위는 서로 다릅니다.</figcaption>
           <svg class="cv cv-w" viewBox="0 0 1040 252" width="1040" height="252" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG01w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><rect x="0" y="0" width="292" height="252" rx="16" class="cm"/><text x="24" y="38" class="k mu">BEFORE · 개편 전</text><text x="24" y="82" class="h i">맞춤 개발</text><text x="24" y="112" class="b mu">기관마다 새로 개발</text><text x="24" y="156" class="s mu">구축 기간</text><text x="268" y="156" class="x i" text-anchor="end">1~2개월</text><rect x="24" y="168" width="244" height="12" rx="6" class="trk"/><rect x="24" y="168" width="244" height="12" rx="6" class="bm"/><text x="24" y="224" class="s mu">구축 비용</text><text x="268" y="224" class="x i" text-anchor="end">부담 큼</text><rect x="344" y="0" width="352" height="252" rx="16" class="cd"/><text x="368" y="38" class="k br">HOW · 모듈화 개편</text><text x="368" y="82" class="h wh">공통 기능 + 추가 견적</text><text x="368" y="112" class="s dm">개발 범위를 공통 모듈과 추가 견적으로 분리</text><rect x="368" y="128" width="150" height="34" rx="9" class="chd"/><text x="443" y="150" class="b wh" text-anchor="middle">기업 모집</text><rect x="530" y="128" width="150" height="34" rx="9" class="chd"/><text x="605" y="150" class="b wh" text-anchor="middle">공고 등록</text><rect x="368" y="170" width="150" height="34" rx="9" class="chd"/><text x="443" y="192" class="b wh" text-anchor="middle">홍보</text><rect x="530" y="170" width="150" height="34" rx="9" class="chd"/><text x="605" y="192" class="b wh" text-anchor="middle">실적 조사</text><rect x="368" y="214" width="304" height="30" rx="9" class="cho"/><text x="520" y="234" class="s br" text-anchor="middle">추가 개발 · 광고 노출량만 별도 견적</text><rect x="748" y="0" width="292" height="252" rx="16" class="co" fill="url(#cvG01w)"/><text x="772" y="38" class="k dk2">AFTER · 개편 후</text><text x="772" y="86" class="n dk">구축 2~3주</text><text x="772" y="128" class="n2 dk">약 60~70% 절감</text><path d="M772 150 H1016" class="lno"/><text x="772" y="176" class="s dk2">구축 기간</text><rect x="772" y="186" width="244" height="12" rx="6" class="trk-o"/><rect x="772" y="186" width="78" height="12" rx="6" class="bk"/><text x="772" y="232" class="s dk2">공통 기능 + 필요한 개발만 추가</text><path d="M304 126 H330" class="ar"/><path d="M324 120 L331 126 L324 132" class="ar"/><path d="M708 126 H734" class="ar"/><path d="M728 120 L735 126 L728 132" class="ar"/></svg>
           <svg class="cv cv-n" viewBox="0 0 320 680" width="320" height="680" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG01n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><rect x="0" y="0" width="320" height="180" rx="14" class="cm"/><text x="20" y="30" class="k mu">BEFORE · 개편 전</text><text x="20" y="66" class="h i">맞춤 개발</text><text x="20" y="92" class="b mu">기관마다 새로 개발</text><text x="20" y="122" class="s mu">구축 기간</text><text x="300" y="122" class="x i" text-anchor="end">1~2개월</text><rect x="20" y="134" width="280" height="10" rx="5" class="trk"/><rect x="20" y="134" width="280" height="10" rx="5" class="bm"/><text x="20" y="168" class="s mu">구축 비용</text><text x="300" y="168" class="x i" text-anchor="end">부담 큼</text><path d="M160 184 V198" class="ar"/><path d="M154 192 L160 199 L166 192" class="ar"/><rect x="0" y="206" width="320" height="232" rx="14" class="cd"/><text x="20" y="236" class="k br">HOW · 모듈화 개편</text><text x="20" y="270" class="h wh">공통 기능 + 추가 견적</text><text x="20" y="296" class="s dm">공통 모듈과 추가 견적으로 분리</text><rect x="20" y="310" width="138" height="32" rx="8" class="chd"/><text x="89" y="331" class="b wh" text-anchor="middle">기업 모집</text><rect x="162" y="310" width="138" height="32" rx="8" class="chd"/><text x="231" y="331" class="b wh" text-anchor="middle">공고 등록</text><rect x="20" y="350" width="138" height="32" rx="8" class="chd"/><text x="89" y="371" class="b wh" text-anchor="middle">홍보</text><rect x="162" y="350" width="138" height="32" rx="8" class="chd"/><text x="231" y="371" class="b wh" text-anchor="middle">실적 조사</text><rect x="20" y="392" width="280" height="30" rx="8" class="cho"/><text x="160" y="412" class="s br" text-anchor="middle">추가 개발 · 광고 노출량만 별도 견적</text><path d="M160 442 V456" class="ar"/><path d="M154 450 L160 457 L166 450" class="ar"/><rect x="0" y="464" width="320" height="216" rx="14" class="co" fill="url(#cvG01n)"/><text x="20" y="494" class="k dk2">AFTER · 개편 후</text><text x="20" y="536" class="n dk">구축 2~3주</text><text x="20" y="572" class="n2 dk">약 60~70% 절감</text><path d="M20 588 H300" class="lno"/><text x="20" y="608" class="s dk2">구축 기간</text><rect x="20" y="619" width="280" height="10" rx="5" class="trk-o"/><rect x="20" y="619" width="70" height="10" rx="5" class="bk"/><text x="20" y="664" class="s dk2">공통 기능 + 필요한 개발만 추가</text></svg>
         </figure>
@@ -739,29 +724,6 @@ details.events[open] summary::after{content:"–"}
             <strong>구축 비용 <span class="big">약 60~70% 절감</span><br>구축 기간 <span class="big">2~3주</span></strong>
             <p>전국 공공 고용기관 <b>12곳</b> 수주 참여(공동 수주 포함). 동료들도 같은 기준으로 견적을 내고 판매했습니다.</p>
           </div>
-        </div>
-        <div class="case-foot">
-          <div class="compare" style="flex:1 1 100%">
-            <div class="cmp">
-              <span class="k">개편 전</span>
-              <dl>
-                <div><dt>구축 비용</dt><dd>맞춤 개발로 부담 큼</dd></div>
-                <div><dt>구축 기간</dt><dd>1~2개월</dd></div>
-                <div><dt>만드는 방식</dt><dd>기관마다 새로 개발</dd></div>
-              </dl>
-            </div>
-            <span class="arrow" aria-hidden="true">→</span>
-            <div class="cmp after">
-              <span class="k">개편 후</span>
-              <dl>
-                <div><dt>구축 비용</dt><dd>약 60~70% 절감</dd></div>
-                <div><dt>구축 기간</dt><dd>2~3주</dd></div>
-                <div><dt>만드는 방식</dt><dd>공통 기능 + 필요한 개발만 추가</dd></div>
-              </dl>
-            </div>
-          </div>
-          <span class="dot" aria-hidden="true"></span>
-          <span>개편 전후 제공 범위는 서로 다릅니다.</span>
         </div>
       </article>
 
