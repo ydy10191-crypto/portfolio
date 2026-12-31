@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>양동민 — 사업개발 · 전략기획 · AI/AX</title>
-<meta name="description" content="7년차 사업개발 · 전략기획, 양동민의 커리어 아카이브.">
+<meta name="description" content="7년차 사업개발 · 전략기획, 커리어 아카이브.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="양동민 — 사업개발 · 전략기획 · AI/AX">
-<meta property="og:description" content="7년차 사업개발 · 전략기획, 양동민의 커리어 아카이브.">
+<meta property="og:description" content="7년차 사업개발 · 전략기획, 커리어 아카이브.">
 <meta property="og:type" content="profile">
 <!-- Pretendard(선택) — CDN이 막혀도 시스템 산세리프로 자연스럽게 대체됩니다 -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -87,13 +87,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero-meta{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--dark-muted);font-size:14px}
 .hero-meta span{display:inline-flex;align-items:center;gap:8px}
 .hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent-br)}
-.hero-stats{margin-top:clamp(48px,7vw,76px);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--dark-line)}
-.hero-stats li{padding:22px 20px 0 0;border-right:1px solid var(--dark-line);padding-left:20px}
-.hero-stats li:first-child{padding-left:0}
-.hero-stats li:last-child{border-right:0}
-.hero-stats strong{display:block;font-size:clamp(24px,2.8vw,34px);font-weight:800;letter-spacing:-.04em;color:var(--dark-ink);line-height:1.15}
-.hero-stats span{display:block;margin-top:8px;font-size:13.5px;color:var(--dark-muted);line-height:1.5}
-@media (max-width:760px){.hero-stats{grid-template-columns:1fr 1fr}.hero-stats li{border-right:0;padding:18px 0 4px;border-bottom:1px solid var(--dark-line)}.hero-stats li:first-child{padding-left:0}.hero-stats li:nth-child(odd){border-right:1px solid var(--dark-line);padding-right:14px}.hero-stats li:nth-child(even){padding-left:16px}}
 
 /* ---------- sections ---------- */
 .section{padding:clamp(72px,10vw,120px) 0}
@@ -201,6 +194,74 @@ ul,ol{margin:0;padding:0;list-style:none}
 .case-foot .dot{width:4px;height:4px;border-radius:50%;background:var(--line-2)}
 @media (max-width:860px){.case-head{grid-template-columns:auto minmax(0,1fr)}.case-meta{grid-column:1/-1;justify-content:flex-start}.case-grid{grid-template-columns:1fr}.case-col{border-left:0;border-top:1px solid var(--line)}.case-col:first-child{border-top:0}}
 
+/* ---------- case infographics ---------- */
+.case-viz{margin:0;padding:clamp(16px,2.2vw,24px) clamp(22px,3vw,36px) clamp(18px,2.4vw,26px);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f7f2ea 0%,#fcfaf6 100%)}
+.case-viz figcaption{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.13em;color:var(--accent-ink);margin-bottom:clamp(10px,1.4vw,16px)}
+.case-viz figcaption::before{content:"";width:22px;height:1px;background:currentColor;opacity:.55;flex:none}
+.case-viz svg{display:block;width:100%;height:auto}
+.case-viz .cv-n{display:none}
+@media (max-width:1100px){.case-viz .cv-w{display:none}.case-viz .cv-n{display:block;max-width:440px;margin-inline:auto}}
+.cv text{font-family:var(--font);letter-spacing:-.015em}
+.cv .k{font-weight:800;letter-spacing:.13em}
+.cv .h{font-weight:800;letter-spacing:-.035em}
+.cv .h2{font-weight:800;letter-spacing:-.03em}
+.cv .b{font-weight:600}
+.cv .s{font-weight:600}
+.cv .v{font-weight:800;letter-spacing:-.02em}
+.cv .x{font-weight:800;letter-spacing:-.02em}
+.cv .n{font-weight:800;letter-spacing:-.045em}
+.cv .n2{font-weight:800;letter-spacing:-.035em}
+.cv .p1{font-size:13px;font-weight:800;letter-spacing:-.02em}
+.cv .p2{font-size:12px;font-weight:800;letter-spacing:-.02em}
+.cv-w .k{font-size:12px}
+.cv-w .h{font-size:22px}
+.cv-w .h2{font-size:18px}
+.cv-w .b{font-size:15px}
+.cv-w .s{font-size:13px}
+.cv-w .v{font-size:20px}
+.cv-w .x{font-size:17px}
+.cv-w .n{font-size:34px}
+.cv-w .n2{font-size:25px}
+.cv-n .k{font-size:10px}
+.cv-n .h{font-size:17px}
+.cv-n .h2{font-size:15px}
+.cv-n .b{font-size:12.5px}
+.cv-n .s{font-size:11.5px}
+.cv-n .v{font-size:14px}
+.cv-n .x{font-size:14px}
+.cv-n .n{font-size:27px}
+.cv-n .n2{font-size:20px}
+.cv .i{fill:#14110e}
+.cv .i2{fill:#3d362f}
+.cv .mu{fill:#7b7268}
+.cv .ac{fill:#d54b14}
+.cv .br{fill:#ff6a2b}
+.cv .wh{fill:#f6f1e9}
+.cv .w2{fill:#ddd2c4}
+.cv .dm{fill:#a89e93}
+.cv .dk{fill:#1c0d05}
+.cv .bk{fill:#1c0d05}
+.cv .dk2{fill:#3b1c0c}
+.cv .br2{fill:#ffc3a0}
+.cv .cl{fill:#fffdf9;stroke:#d9cdbb;stroke-width:1}
+.cv .cm{fill:#f1ebe1;stroke:#d6c9b8;stroke-width:1}
+.cv .cd{fill:#14110e;stroke:#2f2823;stroke-width:1}
+.cv .co{stroke:#c4430f;stroke-width:1}
+.cv .chd{fill:#1d1815;stroke:#3a3029;stroke-width:1}
+.cv .cho{fill:none;stroke:#ff6a2b;stroke-width:1.2;stroke-dasharray:4 3;opacity:.8}
+.cv .pill{fill:#f7dccd;stroke:#e5b79f;stroke-width:1}
+.cv .trk{fill:#e4dacb}
+.cv .trk-o{fill:rgba(28,13,5,.16)}
+.cv .bm{fill:#b9ab97}
+.cv .nd-l{fill:#fffdf9;stroke:#d54b14;stroke-width:3}
+.cv .nd-a{fill:#d54b14;stroke:#fffdf9;stroke-width:2}
+.cv .nd-d{fill:#14110e;stroke:#ff6a2b;stroke-width:3}
+.cv .ar{stroke:#d54b14;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cv .ln{stroke:#e0d6c6;stroke-width:1;fill:none}
+.cv .lnd{stroke:#2f2823;stroke-width:1;fill:none}
+.cv .lno{stroke:rgba(28,13,5,.22);stroke-width:1;fill:none}
+.cv .seg{stroke:#d54b14;stroke-width:3;fill:none;stroke-linecap:round}
+
 /* case comparison */
 .compare{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin-top:4px}
 .cmp{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f3}
@@ -276,7 +337,6 @@ details.events[open] summary::after{content:"–"}
 /* hero 3D scene */
 .hero-scene{position:absolute;top:-58px;right:-18px;width:460px;height:460px;perspective:1200px;pointer-events:none;z-index:0}
 .hero-copy{position:relative;z-index:1;max-width:640px}
-.hero-stats{position:relative;z-index:1}
 .scene-tilt{position:absolute;inset:0;transform-style:preserve-3d;transform:translate3d(calc(var(--px,0) * 10px),calc(var(--py,0) * 8px),0) rotateX(calc(-12deg + var(--rx,0deg))) rotateY(calc(20deg + var(--ry,0deg)));transition:transform .45s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .scene-float{position:absolute;inset:0;transform-style:preserve-3d;animation:sceneFloat 9s ease-in-out infinite}
 @keyframes sceneFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-14px,0)}}
@@ -421,7 +481,7 @@ details.events[open] summary::after{content:"–"}
     <div class="hero-copy">
       <span class="eyebrow">사업개발 · 전략기획 · AI/AX</span>
       <h1 id="hero-name">양동민</h1>
-      <p class="hero-tagline">7년차 사업개발 · 전략기획,<br><em>양동민의 커리어 아카이브</em></p>
+      <p class="hero-tagline">7년차 사업개발 · 전략기획,<br><em>커리어 아카이브</em></p>
       <p class="hero-sub">채용·HR·교육 도메인에서 사업개발팀 파트장으로 일하며, 상품·가격 설계부터 공공·민간 입찰 수주, 신규 시장 발굴까지의 기록을 정리했습니다.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#contact">연락처 보기 <span class="arr" aria-hidden="true">→</span></a>
@@ -432,13 +492,6 @@ details.events[open] summary::after{content:"–"}
         <span>2019.11부터 채용 · HR · 교육 사업개발</span>
       </p>
     </div>
-
-    <ul class="hero-stats" aria-label="핵심 숫자">
-      <li><strong>12곳</strong><span>전국 공공 고용기관 수주 참여 (공동 수주 포함)</span></li>
-      <li><strong>200개사</strong><span>2025 8개 부처 공동 채용박람회 PM</span></li>
-      <li><strong>연 약 25건</strong><span>취업행사 제안서 작성</span></li>
-      <li><strong>10개 분야</strong><span>초·중·고 교육사업 발굴</span></li>
-    </ul>
   </div>
 </section>
 
@@ -661,6 +714,13 @@ details.events[open] summary::after{content:"–"}
           </div>
           <ul class="case-meta"><li>상품 기획</li><li>가격 설계</li><li>공공 영업</li></ul>
         </div>
+        <!-- CASE 01 VIZ:START -->
+        <figure class="case-viz" role="img" aria-label="개편 전 맞춤 개발(구축 기간 1~2개월, 비용 부담 큼)에서 공통 기능 모듈과 추가 견적으로 개편해 구축 2~3주, 약 60~70% 절감으로 바뀐 비교 도식">
+          <figcaption>한눈에 보기 — 개편 전 → 모듈화 → 개편 후</figcaption>
+          <svg class="cv cv-w" viewBox="0 0 1040 252" width="1040" height="252" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG01w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><rect x="0" y="0" width="292" height="252" rx="16" class="cm"/><text x="24" y="38" class="k mu">BEFORE · 개편 전</text><text x="24" y="82" class="h i">맞춤 개발</text><text x="24" y="112" class="b mu">기관마다 새로 개발</text><text x="24" y="156" class="s mu">구축 기간</text><text x="268" y="156" class="x i" text-anchor="end">1~2개월</text><rect x="24" y="168" width="244" height="12" rx="6" class="trk"/><rect x="24" y="168" width="244" height="12" rx="6" class="bm"/><text x="24" y="224" class="s mu">구축 비용</text><text x="268" y="224" class="x i" text-anchor="end">부담 큼</text><rect x="344" y="0" width="352" height="252" rx="16" class="cd"/><text x="368" y="38" class="k br">HOW · 모듈화 개편</text><text x="368" y="82" class="h wh">공통 기능 + 추가 견적</text><text x="368" y="112" class="s dm">개발 범위를 공통 모듈과 추가 견적으로 분리</text><rect x="368" y="128" width="150" height="34" rx="9" class="chd"/><text x="443" y="150" class="b wh" text-anchor="middle">기업 모집</text><rect x="530" y="128" width="150" height="34" rx="9" class="chd"/><text x="605" y="150" class="b wh" text-anchor="middle">공고 등록</text><rect x="368" y="170" width="150" height="34" rx="9" class="chd"/><text x="443" y="192" class="b wh" text-anchor="middle">홍보</text><rect x="530" y="170" width="150" height="34" rx="9" class="chd"/><text x="605" y="192" class="b wh" text-anchor="middle">실적 조사</text><rect x="368" y="214" width="304" height="30" rx="9" class="cho"/><text x="520" y="234" class="s br" text-anchor="middle">추가 개발 · 광고 노출량만 별도 견적</text><rect x="748" y="0" width="292" height="252" rx="16" class="co" fill="url(#cvG01w)"/><text x="772" y="38" class="k dk2">AFTER · 개편 후</text><text x="772" y="86" class="n dk">구축 2~3주</text><text x="772" y="128" class="n2 dk">약 60~70% 절감</text><path d="M772 150 H1016" class="lno"/><text x="772" y="176" class="s dk2">구축 기간</text><rect x="772" y="186" width="244" height="12" rx="6" class="trk-o"/><rect x="772" y="186" width="78" height="12" rx="6" class="bk"/><text x="772" y="232" class="s dk2">공통 기능 + 필요한 개발만 추가</text><path d="M304 126 H330" class="ar"/><path d="M324 120 L331 126 L324 132" class="ar"/><path d="M708 126 H734" class="ar"/><path d="M728 120 L735 126 L728 132" class="ar"/></svg>
+          <svg class="cv cv-n" viewBox="0 0 320 680" width="320" height="680" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG01n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><rect x="0" y="0" width="320" height="180" rx="14" class="cm"/><text x="20" y="30" class="k mu">BEFORE · 개편 전</text><text x="20" y="66" class="h i">맞춤 개발</text><text x="20" y="92" class="b mu">기관마다 새로 개발</text><text x="20" y="122" class="s mu">구축 기간</text><text x="300" y="122" class="x i" text-anchor="end">1~2개월</text><rect x="20" y="134" width="280" height="10" rx="5" class="trk"/><rect x="20" y="134" width="280" height="10" rx="5" class="bm"/><text x="20" y="168" class="s mu">구축 비용</text><text x="300" y="168" class="x i" text-anchor="end">부담 큼</text><path d="M160 184 V198" class="ar"/><path d="M154 192 L160 199 L166 192" class="ar"/><rect x="0" y="206" width="320" height="232" rx="14" class="cd"/><text x="20" y="236" class="k br">HOW · 모듈화 개편</text><text x="20" y="270" class="h wh">공통 기능 + 추가 견적</text><text x="20" y="296" class="s dm">공통 모듈과 추가 견적으로 분리</text><rect x="20" y="310" width="138" height="32" rx="8" class="chd"/><text x="89" y="331" class="b wh" text-anchor="middle">기업 모집</text><rect x="162" y="310" width="138" height="32" rx="8" class="chd"/><text x="231" y="331" class="b wh" text-anchor="middle">공고 등록</text><rect x="20" y="350" width="138" height="32" rx="8" class="chd"/><text x="89" y="371" class="b wh" text-anchor="middle">홍보</text><rect x="162" y="350" width="138" height="32" rx="8" class="chd"/><text x="231" y="371" class="b wh" text-anchor="middle">실적 조사</text><rect x="20" y="392" width="280" height="30" rx="8" class="cho"/><text x="160" y="412" class="s br" text-anchor="middle">추가 개발 · 광고 노출량만 별도 견적</text><path d="M160 442 V456" class="ar"/><path d="M154 450 L160 457 L166 450" class="ar"/><rect x="0" y="464" width="320" height="216" rx="14" class="co" fill="url(#cvG01n)"/><text x="20" y="494" class="k dk2">AFTER · 개편 후</text><text x="20" y="536" class="n dk">구축 2~3주</text><text x="20" y="572" class="n2 dk">약 60~70% 절감</text><path d="M20 588 H300" class="lno"/><text x="20" y="608" class="s dk2">구축 기간</text><rect x="20" y="619" width="280" height="10" rx="5" class="trk-o"/><rect x="20" y="619" width="70" height="10" rx="5" class="bk"/><text x="20" y="664" class="s dk2">공통 기능 + 필요한 개발만 추가</text></svg>
+        </figure>
+        <!-- CASE 01 VIZ:END -->
         <div class="case-grid">
           <div class="case-col">
             <h4><i>1</i>문제</h4>
@@ -715,6 +775,13 @@ details.events[open] summary::after{content:"–"}
           </div>
           <ul class="case-meta"><li>기존 고객 제안</li><li>상품 결합</li></ul>
         </div>
+        <!-- CASE 02 VIZ:START -->
+        <figure class="case-viz" role="img" aria-label="채용광고 단일 이용에서 약 6개월 문제 정의·제안 협의를 거쳐 ATS+채용대행 확장, 사내 전문 부서로 이관되는 타임라인">
+          <figcaption>한눈에 보기 — 약 6개월 전환 타임라인</figcaption>
+          <svg class="cv cv-w" viewBox="0 0 1040 232" width="1040" height="232" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG02w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><path d="M40 32 H1000" class="ln"/><path d="M170 32 H870" class="seg"/><text x="170" y="16" class="k mu" text-anchor="middle">AS-IS</text><text x="520" y="16" class="k ac" text-anchor="middle">PROCESS</text><text x="870" y="16" class="k ac" text-anchor="middle">TO-BE</text><rect x="293" y="19" width="104" height="26" rx="13" class="pill"/><text x="345" y="36" class="p1 ac" text-anchor="middle">약 6개월</text><circle cx="170" cy="32" r="7" class="nd-l"/><circle cx="520" cy="32" r="7" class="nd-a"/><circle cx="870" cy="32" r="7" class="nd-d"/><rect x="16" y="56" width="308" height="176" rx="16" class="cm"/><text x="40" y="112" class="h i">채용광고 단일 이용</text><text x="40" y="150" class="b mu">채용건마다 따로 발주</text><text x="40" y="178" class="b mu">채용 방식별로 나뉜 상품</text><rect x="366" y="56" width="308" height="176" rx="16" class="cd"/><text x="390" y="106" class="h wh">문제 정의 · 제안 협의</text><text x="390" y="142" class="b br">약 6개월간 협의</text><text x="390" y="168" class="b w2">채용 방식에 맞는 상품 조합으로</text><text x="390" y="194" class="b w2">비용을 줄이는 방안 제안</text><rect x="716" y="56" width="308" height="176" rx="16" class="co" fill="url(#cvG02w)"/><text x="740" y="100" class="h dk">ATS + 채용대행 확장</text><text x="740" y="136" class="b dk2">수시 채용 → ATS 통합 관리</text><text x="740" y="162" class="b dk2">정규 채용 → 채용대행</text><rect x="740" y="180" width="260" height="36" rx="9" class="bk"/><text x="870" y="204" class="x br2" text-anchor="middle">사내 전문 부서로 이관</text><path d="M332 144 H354" class="ar"/><path d="M348 138 L355 144 L348 150" class="ar"/><path d="M682 144 H704" class="ar"/><path d="M698 138 L705 144 L698 150" class="ar"/></svg>
+          <svg class="cv cv-n" viewBox="0 0 320 516" width="320" height="516" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG02n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><rect x="0" y="0" width="320" height="124" rx="14" class="cm"/><text x="20" y="28" class="k mu">START · 현재</text><text x="20" y="60" class="h i">채용광고 단일 이용</text><text x="20" y="86" class="b mu">채용건마다 따로 발주</text><text x="20" y="110" class="b mu">방식별로 나뉜 상품 구조</text><path d="M160 128 V158" class="ar"/><path d="M154 152 L160 159 L166 152" class="ar"/><rect x="20" y="135" width="112" height="26" rx="13" class="pill"/><text x="76" y="153" class="p2 ac" text-anchor="middle">약 6개월</text><rect x="0" y="168" width="320" height="148" rx="14" class="cd"/><text x="20" y="196" class="k br">PROCESS</text><text x="20" y="230" class="h wh">문제 정의 · 제안 협의</text><text x="20" y="256" class="b w2">채용 방식에 맞는 상품 조합으로</text><text x="20" y="282" class="b w2">비용을 줄이는 방안 제안</text><path d="M160 320 V332" class="ar"/><path d="M154 326 L160 333 L166 326" class="ar"/><rect x="0" y="340" width="320" height="176" rx="14" class="co" fill="url(#cvG02n)"/><text x="20" y="368" class="k dk2">TO-BE · 전환</text><text x="20" y="402" class="h dk">ATS + 채용대행 확장</text><text x="20" y="432" class="b dk2">수시 채용 → ATS 통합 관리</text><text x="20" y="458" class="b dk2">정규 채용 → 채용대행</text><rect x="16" y="474" width="288" height="30" rx="9" class="bk"/><text x="160" y="494" class="x br2" text-anchor="middle">사내 전문 부서로 이관</text></svg>
+        </figure>
+        <!-- CASE 02 VIZ:END -->
         <div class="case-grid">
           <div class="case-col">
             <h4><i>1</i>문제</h4>
@@ -746,6 +813,13 @@ details.events[open] summary::after{content:"–"}
           </div>
           <ul class="case-meta"><li>서비스 기획</li><li>상품화</li><li>PM</li></ul>
         </div>
+        <!-- CASE 03 VIZ:START -->
+        <figure class="case-viz" role="img" aria-label="기획·공간 설계, 참여사 온보딩, 라이브 운영(4건), 결과 리포트 순서의 4단계 실행 파이프라인">
+          <figcaption>한눈에 보기 — 4단계 실행 파이프라인</figcaption>
+          <svg class="cv cv-w" viewBox="0 0 1040 176" width="1040" height="176" aria-hidden="true" focusable="false"><rect x="0" y="0" width="242" height="176" rx="16" class="cl"/><text x="22" y="36" class="k ac">STEP 01</text><text x="22" y="76" class="h i">기획 · 공간 설계</text><text x="22" y="108" class="s mu">설명회·상담·면접이</text><text x="22" y="130" class="s mu">이어지는 서비스 구조 설계</text><rect x="266" y="0" width="242" height="176" rx="16" class="cl"/><text x="288" y="36" class="k ac">STEP 02</text><text x="288" y="76" class="h i">참여사 온보딩</text><text x="288" y="108" class="s mu">참여사 요구사항 정리</text><text x="288" y="130" class="s mu">구현 범위 협의</text><rect x="532" y="0" width="242" height="176" rx="16" class="cd"/><text x="554" y="36" class="k br">STEP 03</text><text x="554" y="76" class="h wh">라이브 운영</text><text x="554" y="124" class="n br">4건</text><text x="554" y="154" class="s dm">2022년 메타버스 채용행사</text><rect x="798" y="0" width="242" height="176" rx="16" class="cl"/><text x="820" y="36" class="k ac">STEP 04</text><text x="820" y="76" class="h i">결과 리포트</text><text x="820" y="108" class="s mu">행사 운영 결과 정리</text><text x="820" y="130" class="s mu">2022.08 언론 보도 소개</text><path d="M251 89 L257 95 L251 101" class="ar"/><path d="M517 89 L523 95 L517 101" class="ar"/><path d="M783 89 L789 95 L783 101" class="ar"/></svg>
+          <svg class="cv cv-n" viewBox="0 0 320 460" width="320" height="460" aria-hidden="true" focusable="false"><rect x="0" y="0" width="320" height="100" rx="13" class="cl"/><text x="20" y="26" class="k ac">STEP 01</text><text x="20" y="56" class="h i">기획 · 공간 설계</text><text x="20" y="82" class="s mu">설명회·상담·면접 잇는 구조 설계</text><path d="M160 102 V112" class="ar"/><path d="M154 106 L160 113 L166 106" class="ar"/><rect x="0" y="120" width="320" height="100" rx="13" class="cl"/><text x="20" y="146" class="k ac">STEP 02</text><text x="20" y="176" class="h i">참여사 온보딩</text><text x="20" y="202" class="s mu">참여사 요구사항 정리 · 구현 범위 협의</text><path d="M160 222 V232" class="ar"/><path d="M154 226 L160 233 L166 226" class="ar"/><rect x="0" y="240" width="320" height="100" rx="13" class="cd"/><text x="20" y="266" class="k br">STEP 03</text><text x="20" y="296" class="h wh">라이브 운영</text><text x="300" y="298" class="n2 br" text-anchor="end">4건</text><text x="20" y="322" class="s dm">2022년 메타버스 채용행사</text><path d="M160 342 V352" class="ar"/><path d="M154 346 L160 353 L166 346" class="ar"/><rect x="0" y="360" width="320" height="100" rx="13" class="cl"/><text x="20" y="386" class="k ac">STEP 04</text><text x="20" y="416" class="h i">결과 리포트</text><text x="20" y="442" class="s mu">운영 결과 정리 · 2022.08 언론 소개</text></svg>
+        </figure>
+        <!-- CASE 03 VIZ:END -->
         <div class="case-grid">
           <div class="case-col">
             <h4><i>1</i>문제</h4>
@@ -783,6 +857,13 @@ details.events[open] summary::after{content:"–"}
           </div>
           <ul class="case-meta"><li>제안 · 발표</li><li>행사 PM</li><li>채용 브랜딩</li></ul>
         </div>
+        <!-- CASE 04 VIZ:START -->
+        <figure class="case-viz" role="img" aria-label="연간 수행 볼륨: 취업행사 제안서 연 약 25건, 채용 브랜딩 연 약 25건, 제안 발표 연 약 15건. 주요 행사: 2025 8개 부처 공동 채용박람회 200개사, IT기업 106개, AI 인재 페스티벌 기업 채용관 60개">
+          <figcaption>한눈에 보기 — 연간 수행 볼륨과 주요 행사</figcaption>
+          <svg class="cv cv-w" viewBox="0 0 1040 268" width="1040" height="268" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG04w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><text x="0" y="16" class="k ac">연간 수행 볼륨</text><text x="0" y="56" class="b i2">취업행사 제안서</text><text x="496" y="56" class="v i" text-anchor="end">연 약 25건</text><rect x="0" y="66" width="496" height="14" rx="7" class="trk"/><rect x="0" y="66" width="496" height="14" rx="7" fill="url(#cvG04w)"/><text x="0" y="140" class="b i2">채용 브랜딩 제안서 · 기획서</text><text x="496" y="140" class="v i" text-anchor="end">연 약 25건</text><rect x="0" y="150" width="496" height="14" rx="7" class="trk"/><rect x="0" y="150" width="496" height="14" rx="7" fill="url(#cvG04w)"/><text x="0" y="224" class="b i2">제안 발표</text><text x="496" y="224" class="v i" text-anchor="end">연 약 15건</text><rect x="0" y="234" width="496" height="14" rx="7" class="trk"/><rect x="0" y="234" width="298" height="14" rx="7" fill="#14110e"/><text x="524" y="16" class="k ac">주요 행사 규모</text><rect x="524" y="44" width="516" height="68" rx="12" class="cd"/><text x="548" y="90" class="n br">200개사</text><text x="690" y="74" class="b wh">2025 8개 부처 공동 채용박람회</text><text x="690" y="96" class="s dm">메인 PM · 8개 부처 공동 주최</text><rect x="524" y="122" width="516" height="68" rx="12" class="cl"/><text x="548" y="168" class="n ac">106개</text><text x="690" y="152" class="b i">2024 IT인재 양성과정 채용박람회</text><text x="690" y="174" class="s mu">메인 PM · 5대 은행 참여</text><rect x="524" y="200" width="516" height="68" rx="12" class="cl"/><text x="548" y="246" class="n ac">60개</text><text x="690" y="230" class="b i">2025 AI 인재 페스티벌</text><text x="690" y="252" class="s mu">기획·현장 운영 총괄 · 기업 채용관</text></svg>
+          <svg class="cv cv-n" viewBox="0 0 320 400" width="320" height="400" aria-hidden="true" focusable="false"><defs><linearGradient id="cvG04n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a52"/><stop offset="1" stop-color="#d54b14"/></linearGradient></defs><text x="0" y="14" class="k ac">연간 수행 볼륨</text><text x="0" y="44" class="b i2">취업행사 제안서</text><text x="320" y="44" class="v i" text-anchor="end">연 약 25건</text><rect x="0" y="52" width="320" height="12" rx="6" class="trk"/><rect x="0" y="52" width="320" height="12" rx="6" fill="url(#cvG04n)"/><text x="0" y="88" class="b i2">채용 브랜딩 제안서 · 기획서</text><text x="320" y="88" class="v i" text-anchor="end">연 약 25건</text><rect x="0" y="96" width="320" height="12" rx="6" class="trk"/><rect x="0" y="96" width="320" height="12" rx="6" fill="url(#cvG04n)"/><text x="0" y="132" class="b i2">제안 발표</text><text x="320" y="132" class="v i" text-anchor="end">연 약 15건</text><rect x="0" y="140" width="320" height="12" rx="6" class="trk"/><rect x="0" y="140" width="192" height="12" rx="6" fill="#14110e"/><text x="0" y="186" class="k ac">주요 행사 규모</text><rect x="0" y="198" width="320" height="62" rx="11" class="cd"/><text x="16" y="238" class="n br">200개사</text><text x="134" y="224" class="b wh">2025 8개 부처 공동 채용박람회</text><text x="134" y="244" class="s dm">메인 PM</text><rect x="0" y="268" width="320" height="62" rx="11" class="cl"/><text x="16" y="308" class="n ac">106개</text><text x="134" y="294" class="b i">2024 IT인재 양성과정</text><text x="134" y="314" class="s mu">채용박람회 · IT기업</text><rect x="0" y="338" width="320" height="62" rx="11" class="cl"/><text x="16" y="378" class="n ac">60개</text><text x="134" y="364" class="b i">2025 AI 인재 페스티벌</text><text x="134" y="384" class="s mu">기업 채용관</text></svg>
+        </figure>
+        <!-- CASE 04 VIZ:END -->
         <div class="case-grid">
           <div class="case-col">
             <h4><i>1</i>문제</h4>
@@ -851,6 +932,13 @@ details.events[open] summary::after{content:"–"}
           </div>
           <ul class="case-meta"><li>신규 사업</li><li>입찰 판단</li><li>AI/AX 교육</li></ul>
         </div>
+        <!-- CASE 05 VIZ:START -->
+        <figure class="case-viz" role="img" aria-label="입찰 판단 3기준(발주 규모, 예상 수익, 실행 역량)을 거쳐 공공 AX, 초·중·고 10개 분야, 산업별 AI·해커톤으로 사업을 확장하는 흐름">
+          <figcaption>한눈에 보기 — 입찰 판단 3기준 → 사업 확장</figcaption>
+          <svg class="cv cv-w" viewBox="0 0 1040 300" width="1040" height="300" aria-hidden="true" focusable="false"><rect x="0" y="0" width="1040" height="136" rx="16" class="cd"/><text x="24" y="36" class="k br">GATE</text><text x="24" y="72" class="h wh">입찰 판단 3기준</text><text x="24" y="100" class="s dm">참여 여부와 우선순위 제안</text><path d="M296 26 V110" class="lnd"/><path d="M548 26 V110" class="lnd"/><path d="M800 26 V110" class="lnd"/><text x="320" y="36" class="k br">01</text><text x="320" y="72" class="h2 wh">발주 규모</text><text x="320" y="98" class="s dm">새로 들어갈 자리</text><text x="320" y="120" class="s dm">과거 발주·수주 이력</text><text x="572" y="36" class="k br">02</text><text x="572" y="72" class="h2 wh">예상 수익</text><text x="572" y="98" class="s dm">예상 매출 · 원가</text><text x="572" y="120" class="s dm">영업이익률</text><text x="824" y="36" class="k br">03</text><text x="824" y="72" class="h2 wh">실행 역량</text><text x="824" y="98" class="s dm">제안 준비 기간</text><text x="824" y="120" class="s dm">투입 인력</text><path d="M520 144 V166" class="ar"/><path d="M514 160 L520 167 L526 160" class="ar"/><rect x="0" y="178" width="336" height="122" rx="14" class="cl"/><text x="22" y="208" class="k ac">확장 01 · 공공</text><text x="22" y="240" class="h i">공공 AX</text><text x="22" y="268" class="s mu">대형 공공기관 전사 AX 교육사업</text><text x="22" y="290" class="s mu">제안 총괄 · 계약 후 착수 PM</text><rect x="352" y="178" width="336" height="122" rx="14" class="cl"/><text x="374" y="208" class="k ac">확장 02 · 교육</text><text x="374" y="240" class="h i">초·중·고 10개 분야</text><text x="374" y="268" class="s mu">10개 분야 발굴</text><text x="374" y="290" class="s mu">경영진 승인 후 사업계획 수립</text><rect x="704" y="178" width="336" height="122" rx="14" class="cl"/><text x="726" y="208" class="k ac">확장 03 · 산업</text><text x="726" y="240" class="h i">산업별 AI · 해커톤</text><text x="726" y="268" class="s mu">전기·배터리·디스플레이 협회 AI 제안</text><text x="726" y="290" class="s mu">여행·관광 협회 협력 · 해커톤 상품 구성안</text></svg>
+          <svg class="cv cv-n" viewBox="0 0 320 578" width="320" height="578" aria-hidden="true" focusable="false"><rect x="0" y="0" width="320" height="216" rx="14" class="cd"/><text x="20" y="30" class="k br">GATE · 입찰 판단 3기준</text><circle cx="32" cy="59" r="12" class="nd-d"/><text x="32" y="64" class="p2 br" text-anchor="middle">01</text><text x="54" y="64" class="h2 wh">발주 규모</text><text x="54" y="86" class="s dm">새로 들어갈 자리 · 과거 발주·수주 이력</text><circle cx="32" cy="113" r="12" class="nd-d"/><text x="32" y="118" class="p2 br" text-anchor="middle">02</text><text x="54" y="118" class="h2 wh">예상 수익</text><text x="54" y="140" class="s dm">예상 매출 · 원가 · 영업이익률</text><circle cx="32" cy="167" r="12" class="nd-d"/><text x="32" y="172" class="p2 br" text-anchor="middle">03</text><text x="54" y="172" class="h2 wh">실행 역량</text><text x="54" y="194" class="s dm">제안 준비 기간 · 투입 인력</text><path d="M160 220 V236" class="ar"/><path d="M154 230 L160 237 L166 230" class="ar"/><rect x="0" y="246" width="320" height="104" rx="13" class="cl"/><text x="20" y="270" class="k ac">확장 01 · 공공</text><text x="20" y="296" class="h i">공공 AX</text><text x="20" y="320" class="s mu">대형 공공기관 전사 AX 교육사업</text><text x="20" y="340" class="s mu">제안 총괄 · 계약 후 착수 PM</text><rect x="0" y="360" width="320" height="104" rx="13" class="cl"/><text x="20" y="384" class="k ac">확장 02 · 교육</text><text x="20" y="410" class="h i">초·중·고 10개 분야</text><text x="20" y="434" class="s mu">10개 분야 발굴</text><text x="20" y="454" class="s mu">경영진 승인 후 사업계획 수립</text><rect x="0" y="474" width="320" height="104" rx="13" class="cl"/><text x="20" y="498" class="k ac">확장 03 · 산업</text><text x="20" y="524" class="h i">산업별 AI · 해커톤</text><text x="20" y="548" class="s mu">전기·배터리·디스플레이 협회 AI 제안</text><text x="20" y="568" class="s mu">여행·관광 협회 협력 · 해커톤 상품 구성안</text></svg>
+        </figure>
+        <!-- CASE 05 VIZ:END -->
         <div class="case-grid">
           <div class="case-col">
             <h4><i>1</i>문제</h4>
